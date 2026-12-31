@@ -165,4 +165,5 @@ summary = results.groupby(["Semester", "Category"]).agg(
 我在整理資料時發現，給人閱讀的方格課表與提供程式運算的表格不同；資料需要有統一欄位，且同一門必修科目可能有不同的上課班別。
 
 ## Project DEMO VIDEO
-(project_demo.mp4)
+https://drive.google.com/file/d/1qV3zjueO6i3IHGQZHJ_DwzBmxuMDP5PE/view?usp=sharing
+(檔案太大，這是影片連結)
