@@ -28,7 +28,7 @@
 | foreign language | 外語 | 23 | 23 |
 | **合計** | | **237** | **222** |
 
-資料檔案：[大一上 CSV](data/semester1.csv) · [大一下 CSV](data/semester2.csv)
+資料檔案：[大一上 CSV](semester1.csv) · [大一下 CSV](semester2.csv)
 
 主要欄位：
 
@@ -78,7 +78,7 @@
 
 > 下學期不衝堂數是 20 種國文班別情境的平均值，因此可能出現小數，並非實際存在零點幾門課。變化量以未四捨五入的百分比相減。
 
-![上下學期選課自由度比較](images/semester_freedom.png)
+![上下學期選課自由度比較](semester_freedom.png)
 
 **圖一解釋：** 藍色代表上學期，橘色代表下學期 20 種情境的平均值；橘色誤差線為最小至最大自由度範圍，不是統計信賴區間。
 
@@ -99,7 +99,7 @@
 | 星期二第 3–4 節 | 4 | 86 | 46.74% |
 | 星期四第 1–2 節 | 4 | 91 | 49.46% |
 
-![大一下不同國文時段對選課自由度的影響](images/chinese_scenarios.png)
+![大一下不同國文時段對選課自由度的影響](chinese_scenarios.png)
 
 **圖二解釋：** 五種可行國文時段中，星期二第 1–2 節保留最多候選班別（92 個）；星期一第 6–7 節、星期二第 3–4 節最少（86 個）。下學期自由度介於 46.74% 與 50.00%，即使選擇最不利的可行國文時段，仍高於上學期的 39.07%。這是以時間為唯一主要限制所得到的結果，並不代表最有利的時段就一定能選到，或是一個人可以同時修習所有不衝堂課程。
 
@@ -158,21 +158,10 @@ summary = results.groupby(["Semester", "Category"]).agg(
 
 ## How I Used GenAI
 
-我使用 ChatGPT 討論如何把原本的選課輔助系統改為符合 Data Story 的選課自由度分析，並討論如何整理 Excel 與處理同名國文班別。最後由 AI 協助建立分析程式、圖表及 README 草稿。國文需擇一而不是將所有國文課程視為必修，是討論中發現的重要問題。繳交前我需要在 Colab 自行重跑、核對結果並能解釋程式。
+我使用 ChatGPT 討論如何專題內容、整理 Excel ，並協助建立分析程式、圖表及 README 草稿。
 
 ## What I Learned
 
 我在整理資料時發現，給人閱讀的方格課表與提供程式運算的表格不同；資料需要有統一欄位，且同一門必修科目可能有不同的上課班別。
 
-（請在自己於 Colab 重跑程式、操作 GitHub 後，補上實際遇到的困難、解決方法，以及學到的 Python／資料分析／GitHub 技巧。）
-
-## Notebook
-
-[開啟完整 Python Notebook](notebook/course_selection.ipynb)
-
-下載 Notebook 後，可至 [Google Colab](https://colab.research.google.com/) 選擇「上傳筆記本」，並上傳 data 資料夾內的兩個 CSV；依序執行所有程式區塊即可重現分析結果及圖表。
-
-## Project Demo Video
-
-待本人錄製電腦螢幕操作示範後，將影片放入 `video/project_demo.mp4`，並在此新增影片的相對路徑連結。示範內容包含開啟 GitHub README、執行 Notebook、解釋兩張圖表及至少一段程式碼。
 
